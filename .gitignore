@@ -1,0 +1,12 @@
+# Spring Boot
+backend/target/
+backend/*.log
+
+# VS Code
+.vscode/
+
+# Frontend
+frontend/node_modules/
+
+# OS
+.DS_Store
